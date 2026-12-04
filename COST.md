@@ -62,22 +62,35 @@ Per set of Bottom + TopGlass (USD, qty 1, standard build, no finishing):
 JLC3DP shipping to NL (live): Global Standard Direct Line €5.87 (0.13 kg, 10–12 days), EuroPacket €11.07, DHL €21.44.
 Glass reference (Esslinger, live): round mineral 32 mm x 1 mm €1.52.
 
-### Case (CNC aluminium)
+### Case (CNC aluminium) — live auto-quotes 2026-12-04
 
-| Item | Price |
-|---|---|
-| CNC case + caseback | Pending (quote agent running) |
-| Rectangular mineral glass 23.6 x 16.0 x 1.0 mm (custom cut), 4x M1.6x4 screws, O-rings 43.0x1.0 and 1.5x0.6, stainless pusher | Not priced yet |
+JLCCNC anonymous STEP upload (auto-price, may change after their 2–4 h manual review; default tolerance ISO 2768-m, threads and tight bores not in the price). Converted at ECB 2026-12-03: 1 EUR = 1.0827 USD = 0.834 GBP.
 
-### Running total (known items only)
+| Item | Source | 1 watch | 2 watches |
+|---|---|---|---|
+| Middle case + caseback, Al 6061, bead blast + anodize | JLCCNC | €55.81 | €94.97 |
+| Pusher cap + stem, SUS304 | JLCCNC | €61.69 | €109.23 |
+| JLCCNC shipping to NL (Global Standard, 10–12 days; DHL +€15) | JLCCNC | €6.34 | €6.34 |
+| Glass blank, rectangular mineral 25.4 x 18.0 x 1.0, grind to 23.6 x 16.0 | Esslinger 20154-311 | €6.00 | €12.01 |
+| O-rings 43x1 + 1.5x0.7 NBR70 | 123bearing.com | €1.66 | €3.33 |
+| Screws M1.6x4 DIN 912 A2 (4 per watch) | Fusion Fixings UK | €0.82 | €1.25 |
+| **Case total** | | **€132.32** | **€227.13** |
 
-| | Amount |
-|---|---|
-| LCSC parts + handling | €10.06 |
-| BC-2001 clip | €0.50 |
-| PCB order to NL (cart data point) | €15.93 |
-| EU duty on LCSC parcel | €18–21 |
-| Strap | €12.99 |
-| **Known so far** | **≈ €57–60** (+ LCSC shipping, CR2032, case) |
+Not included: shipping of the glass, O-ring and screw orders (US and UK sellers), import VAT/duty on the CNC parcel.
+Reference: PCBWay pre-quote for the middle case only, Al 6061 without finish: €34.89.
+
+### Running total (known items)
+
+| | 1 watch | 2 watches |
+|---|---|---|
+| LCSC parts + handling (MOQ covers 2 watches; 2nd ATtiny44A +€1.78) | €10.06 | €11.84 |
+| EU duty on LCSC parcel | €18–21 | €18–21 |
+| PCBs, 5 pcs, to NL (cart data point) | €15.93 | €15.93 |
+| BC-2001 clip | €0.50 | €1.00 |
+| Strap | €12.99 | €25.98 |
+| CNC case (above) | €132.32 | €227.13 |
+| **Known total** | **≈ €190–193** | **≈ €300–303 (≈ €150 per watch)** |
+
+Still open: LCSC shipping, CR2032, shipping of glass/O-rings/screws, import charges on the CNC parcel.
 
 Tip: EU duty is charged per category on the LCSC parcel, so it costs more than the parts. An EU seller (TME, Farnell) for the whole BOM avoids it.
