@@ -1,9 +1,9 @@
 # Cost ledger
 
-Two parts: (A) what one watch costs to build, (B) what this Claude session costs in agent tokens.
+What one watch costs to build.
 Prices are ex VAT, checked 2026-12-04, with source. "Open" means a real number needs a logged-in cart or an instant quote.
 
-## A. Watch build cost
+## Watch build cost
 
 ### Electronics (LCSC, live product data)
 
@@ -81,26 +81,3 @@ Glass reference (Esslinger, live): round mineral 32 mm x 1 mm $1.65.
 | **Known so far** | **≈ €58–61** (USD counted 1:1 as EUR; + LCSC shipping, CR2032, case) |
 
 Tip: EU duty is charged per category on the LCSC parcel, so it costs more than the parts. An EU seller (TME, Farnell) for the whole BOM avoids it.
-
-## B. Session token cost
-
-Rates (Anthropic API list price, per 1M tokens): Opus 5.5 $4 in / $20 out; Sonnet 5.5 $2 in / $10 out.
-Agent reports give total tokens only, not the in/out split, so cost is a range (all input … all output).
-If this session runs on a Claude subscription, these are equivalent API prices, not a bill.
-
-| # | Agent | Model | Tokens | Cost range |
-|---|---|---|---|---|
-| 1 | Write BUILD.md | Sonnet | 105,205 | $0.21–1.05 |
-| 2 | Case material research | Sonnet | 73,445 | $0.15–0.73 |
-| 3 | Design review | Opus | 104,792 | $0.42–2.10 |
-| 4 | Verify datasheets | Sonnet | 177,166 | $0.35–1.77 |
-| 5 | Verify prices | Sonnet | 175,570 | $0.35–1.76 |
-| 6 | Verify repo facts | Sonnet | 170,590 | $0.34–1.71 |
-| 7 | Case quotes (old printed case) | Sonnet | 135,725 | $0.27–1.36 |
-| 8 | Firmware fixes | Opus | 143,061 | $0.57–2.86 |
-| 9 | CNC case design | Opus | 232,216 | $0.93–4.64 |
-| 10 | CNC case quotes (new STEP) | Sonnet | running | |
-| 11 | Update BUILD.md | Sonnet | running | |
-| | **Agents so far** | | **1,317,770** | **$3.59–17.98** |
-
-The main conversation's own token use is not reported to me, so it is not in this table.
