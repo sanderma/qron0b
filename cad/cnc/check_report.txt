@@ -1,0 +1,89 @@
+middle_case  watertight=True volume=  5294.6 mm3 extents=[49.6, 41.0, 7.0]
+caseback     watertight=True volume=  3605.2 mm3 extents=[45.8, 41.0, 4.9]
+pusher_stem  watertight=True volume=    12.3 mm3 extents=[3.4, 3.4, 3.21]
+pusher_cap   watertight=True volume=     6.7 mm3 extents=[3.6, 3.6, 0.8]
+glass        watertight=True volume=   375.7 mm3 extents=[23.6, 16.0, 1.0]
+
+== PCB part clearance to case parts (mm, negative = interference) ==
+BatteryHolder_Multicomp_BC-2001_1x2032               min  0.315 to caseback     at [-9.93, 10.73, -3.93]
+LED_1206_3216Metric                                  min  1.654 to middle_case  at [-3.89, -6.8, 2.69]
+R_1206_3216Metric                                    min  0.500 to middle_case  at [4.57, -16.3, 1.68]
+SOIC-8_3.9x4.9mm_P1.27mm                             min  0.900 to middle_case  at [10.48, 15.5, 1.66]
+C_1206_3216Metric                                    min  0.500 to middle_case  at [-0.53, -16.3, 2.88]
+Crystal_C38-LF_D3.0mm_L8.0mm_Horizontal              min  0.325 to middle_case  at [15.57, 14.34, 2.76]
+SOIC-14_3.9x8.7mm_P1.27mm                            min  0.900 to middle_case  at [-4.66, 15.5, 1.79]
+SOIC-16_3.9x9.9mm_P1.27mm                            min  0.285 to middle_case  at [-15.15, -15.5, 1.79]
+SW_Tactile_SPST_NO_Straight_CK_PTS636Sx25SMTRLFS     min  0.045 to pusher_stem  at [0.16, -11.39, 4.09]
+CR2032 coin (stand-in)                               min  0.401 to caseback     at [-0.01, 16.0, -2.43]
+J1 allowed envelope below PCB (stand-in)             min  0.350 to caseback     at [14.42, -12.9, -3.9]
+J1 solder joints/pin stubs on top <=1.0 (stand-in)   min  1.500 to middle_case  at [14.77, -13.73, 2.6]
+tightest: [(np.float64(0.045121739093309916), 'SW_Tactile_SPST_NO_Straight_CK_PTS636Sx25SMTRLFS', 'pusher_stem'), (np.float64(0.2852490042003557), 'SOIC-16_3.9x9.9mm_P1.27mm', 'middle_case'), (np.float64(0.31500154597398944), 'BatteryHolder_Multicomp_BC-2001_1x2032', 'caseback'), (np.float64(0.32531327848178143), 'Crystal_C38-LF_D3.0mm_L8.0mm_Horizontal', 'middle_case'), (np.float64(0.35000126873989884), 'J1 allowed envelope below PCB (stand-in)', 'caseback')]
+
+== Vertical clearances (analytic, from the model) ==
+Y1 crystal top 4.60 -> Y1 relief ceiling 4.95: 0.35
+SOIC top 3.35 -> general ceiling 4.3: 0.95
+LED top 2.69 -> glass underside 5.2: 2.51
+BC-2001 bottom -3.93 -> caseback floor -4.25: 0.32
+Cavity depth below PCB underside (to caseback floor): 4.25
+
+== Interference volumes (manifold booleans, mm3) ==
+middle_case  x caseback    : 0.0000
+middle_case  x glass       : 0.0000
+middle_case  x pusher_stem : 0.0000
+middle_case  x pusher_cap  : 0.0000
+pusher_stem  x pusher_cap  : -0.0000
+caseback     x glass       : 0.0000
+middle_case  x bare board (R5 corners): 0.0000
+caseback     x bare board (R5 corners): 0.0000
+board lateral clearance in pocket: 0.25 per side (corner R 5.25 vs 5.0)
+caseback rim inside foam layer (should be 0): 0.0000
+
+== Pusher ==
+rest: foot bottom z=4.140, plunger top 4.09 -> gap 0.050
+pressed to cap stop: foot bottom z=3.690 -> plunger pushed 0.400 (switch travel 0.25; switch bottoms before the cap stop)
+pressed stem to switch housing clearance: 0.250
+pressed stem x middle case: 0.0000 mm3;  cap x case at stop: 0.0000
+O-ring groove z at rest 4.95..5.75, pressed 4.50..5.30; bore spans 4.44..6.20
+
+== Minimum wall / floor thickness (inward rays) ==
+middle_case: 0.1/1/5 % quantiles [0.899, 0.899, 1.496]
+   t=0.84 at [23.54, -14.77, 3.32]
+   t=0.90 at [23.55, 11.05, 3.41]
+   t=0.90 at [-11.66, -1.28, 5.2]
+   t=0.90 at [11.63, 6.79, 4.3]
+   t=0.90 at [-0.03, -7.54, 5.2]
+   t=0.90 at [-7.66, 7.86, 4.3]
+   t=0.90 at [3.57, -7.9, 5.2]
+   t=0.90 at [7.81, 7.27, 4.3]
+   t=0.90 at [11.7, 3.82, 5.2]
+   t=0.90 at [-11.3, -6.21, 5.2]
+   t=0.90 at [1.69, -7.8, 5.2]
+   t=0.90 at [1.03, 7.68, 4.3]
+   t=0.90 at [11.18, -0.71, 5.2]
+   t=0.90 at [-10.93, -7.54, 4.3]
+caseback: 0.1/1/5 % quantiles [0.699, 0.699, 0.999]
+   t=0.61 at [-20.4, 12.83, -0.8]
+   t=0.61 at [20.4, 12.82, -1.49]
+   t=0.62 at [19.79, -12.75, -1.17]
+   t=0.63 at [-20.41, -13.0, -1.2]
+   t=0.70 at [5.09, 20.5, -1.53]
+   t=0.70 at [-3.55, 19.8, -0.83]
+   t=0.70 at [20.5, 5.68, -1.46]
+   t=0.70 at [-19.8, 8.16, -1.33]
+   t=0.70 at [-12.09, 20.5, -1.45]
+   t=0.70 at [20.5, 2.46, -1.32]
+   t=0.70 at [-5.51, -20.5, -1.21]
+   t=0.70 at [10.22, 20.5, -1.13]
+   t=0.70 at [19.8, -1.73, -0.94]
+   t=0.70 at [9.69, -20.5, -1.09]
+
+== 3-axis accessibility (vertical rays from every up/down-facing triangle) ==
+middle_case: area not reachable straight from top or bottom = 0.000 mm2
+caseback: area not reachable straight from top or bottom = 0.000 mm2
+(spring-bar holes are horizontal: drilled in two side setups, not counted above)
+
+== Dimensions / volumes ==
+overall x -24.80..24.80 (49.60), y -20.50..20.50 (41.00), z -5.25..7.45 (12.70) incl. pusher cap
+case height without pusher: 11.45
+middle_case  part    5295 mm3 (14.3 g), stock [53, 44, 9] mm = 20988 mm3, removed 15693 mm3 (75 %)
+caseback     part    3605 mm3 (9.7 g), stock [49, 44, 7] mm = 15092 mm3, removed 11487 mm3 (76 %)

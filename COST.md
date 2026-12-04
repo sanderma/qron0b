@@ -52,7 +52,7 @@ Note on LEDs: red chosen (2026-12-04). The original uses blue, but blue Vf is to
 | Item | Price |
 |---|---|
 | CNC case + caseback | Pending (quote agent running) |
-| Mineral glass, screws, O-rings | Pending |
+| Rectangular mineral glass 23.6 x 16.0 x 1.0 mm (custom cut), 4x M1.6x4 screws, O-rings 43.0x1.0 and 1.5x0.6, stainless pusher | Not priced yet |
 
 ### Running total (known items only)
 
@@ -83,7 +83,7 @@ If this session runs on a Claude subscription, these are equivalent API prices, 
 | 6 | Verify repo facts | Sonnet | 170,590 | $0.34–1.71 |
 | 7 | Case quotes | Sonnet | running | |
 | 8 | Firmware fixes | Opus | 143,061 | $0.57–2.86 |
-| 9 | CNC case design | Opus | running | |
-| | **Agents so far** | | **949,829** | **$2.39–11.98** |
+| 9 | CNC case design | Opus | 232,216 | $0.93–4.64 |
+| | **Agents so far** | | **1,182,045** | **$3.32–16.62** |
 
 The main conversation's own token use is not reported to me, so it is not in this table.
