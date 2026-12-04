@@ -17,6 +17,7 @@ Build one working qron0b binary wristwatch from this repository, in an improved 
 The README shows the product but not how to build it. The review found firmware bugs that can drain the battery, and the printed case is the weakest part of the watch.
 
 ## Hard constraints
+- Quantity: 1 or 2 watches, for personal use. Not for sale (no product certification, no volume pricing).
 - PCB stays as is (no KiCad changes).
 - Only checked facts in docs; if something cannot be checked, say why.
 - The case must fit the existing 35 x 35 mm PCB and its part heights (crystal is the tallest part on top, 3 mm).
