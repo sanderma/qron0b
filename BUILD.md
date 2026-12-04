@@ -60,7 +60,7 @@ The table below combines both files and the schematic.
 | R1 | 1 | 1.5 kOhm | 1206 | Button pull-down (from SW_RIGHT to GND). |
 | R2, R3, R4, R5 | 4 | 1 kOhm | 1206 | LED row resistors. |
 | C1, C2, C3, C4 | 4 | 0.1 uF | 1206 | Decoupling. |
-| D1 to D16 | 16 | LED (any colour) | 1206 | The repository does not give a colour or part number. LED colour: not verified. |
+| D1 to D16 | 16 | LED, red (KT-1206R, LCSC C49018) | 1206 | Use red (or orange/yellow). The original photos show blue, but blue Vf (2.8–3.1 V) is too close to the 3.0 V cell: with the 1 kΩ resistors it gets about 0–0.3 mA and goes dark as the cell drains. Red gets about 1 mA and stays lit down to about 2 V. |
 | SW1 | 1 | Tactile switch | `SW_Tactile_SPST_NO_Straight_CK_PTS636Sx25SMTRLFS` | SMD button (name suggests C&K PTS636 series, not verified). |
 | Y1 | 1 | 32.768 kHz crystal (see note) | `Crystal_C38-LF_D3.0mm_L8.0mm_Horizontal` | Through-hole, 3 mm x 8 mm cylinder. Not in the KiCad BOM. |
 | BT1 | 1 | CR2032 holder | `BatteryHolder_Multicomp_BC-2001_1x2032` | Placed on the bottom (B.Cu) side. Not in the KiCad BOM. |

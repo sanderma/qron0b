@@ -12,7 +12,7 @@ Prices are ex VAT, checked 2026-12-04, with source. "Open" means a real number n
 | U1 | ATtiny44A-SSU (chosen MCU) | C412819 (stock 8) | 1 | $1.93 | $1.93 |
 | U2 | DS1302Z (IDCHIP) | C42436898 | 5 | $0.55 | $0.11 |
 | U3 | 74HC595D Nexperia | C5947 | 5 | $0.48 | $0.10 |
-| D1–16 | LED 1206 (red, KT-1206R) — see note | C49018 | 50 | $0.75 | $0.24 |
+| D1–16 | LED 1206 red, KT-1206R | C49018 | 50 | $0.75 | $0.24 |
 | R2–5 | 1K 1206 | C4410 | 100 | $0.48 | $0.02 |
 | R1 | 1.5K 1206 | C26030 | 100 | $0.49 | $0.01 |
 | C1–4 | 100 nF 1206 | C24497 | 20 | $0.33 | $0.07 |
@@ -22,7 +22,7 @@ Prices are ex VAT, checked 2026-12-04, with source. "Open" means a real number n
 | | LCSC handling fee (order < $15) | | | $3.00 | |
 | | **LCSC subtotal** | | | **$10.89** | **$3.01** |
 
-Note on LEDs: the original watch uses **blue** LEDs (photos). Red is priced here. Choice still open (blue Vf is close to the 3 V cell voltage).
+Note on LEDs: red chosen (2026-12-04). The original uses blue, but blue Vf is too close to the 3 V cell voltage.
 
 ### Other parts
 
