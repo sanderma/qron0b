@@ -1,19 +1,24 @@
 # GOAL
 
 ## What
-A step-by-step guide to physically build one working qron0b binary wristwatch from the files in this repository:
-- Bill of materials (all parts, including parts the KiCad BOM omits: crystal, CR2032 holder, ISP header, battery, strap, filament).
-- PCB order steps (which gerbers/zip to upload, board settings).
-- Hand-assembly order and soldering notes for the parts on the board.
-- First power-up checks, firmware flash (fuses + hex) through the ISP header.
-- 3D-print and case assembly steps.
-- Known pitfalls (the README warns about design flaws).
+Build one working qron0b binary wristwatch from this repository, in an improved version:
+
+1. **Build guide** (`BUILD.md`): parts with real order numbers and prices, PCB order steps, soldering order, flashing, testing, case assembly, known pitfalls. Only checked facts.
+2. **Firmware fixes**, on the existing PCB (no respin):
+   - Edit mode times out after no input.
+   - All four matrix columns get equal on-time (no column left on during idle delays).
+   - RTC refresh and display after setting the time work correctly.
+   - Detect a halted / invalid RTC at power-up and go to edit mode.
+   - Correct DS1302 write-protect handling and register masks.
+   - Target the ATtiny44A (pin-compatible, 4 KB flash); still build for the ATtiny24A if it fits.
+3. **CNC aluminium case** (6061, bead-blasted and anodized): screw-fixed caseback with O-ring, mineral glass window in a recess with gasket, spring-bar lugs for 22 mm straps, actuator for the top-facing tact switch, room for all parts. Delivered as STEP + STL files ready for a CNC instant quote.
 
 ## Why
-The README describes the product but does not tell a builder how to go from repo to a watch on the wrist.
+The README shows the product but not how to build it. The review found firmware bugs that can drain the battery, and the printed case is the weakest part of the watch.
 
 ## Hard constraints
-- Use only facts from this repository or from cited datasheets/vendor pages. Mark anything unverified as "not verified".
-- Do not change the PCB, CAD or firmware.
-- The guide is a document for people (Markdown in the repo, `BUILD.md`), separate from this file.
-- Hand soldering at hobby level (iron + hot air optional); no assembly-service dependency.
+- PCB stays as is (no KiCad changes).
+- Only checked facts in docs; if something cannot be checked, say why.
+- The case must fit the existing 35 x 35 mm PCB and its part heights (crystal is the tallest part on top, 3 mm).
+- Firmware must keep sleep current at the datasheet floor (power-down, WDT off where possible).
+- Keep the original files; add the new case next to them.
