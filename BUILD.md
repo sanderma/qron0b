@@ -84,7 +84,7 @@ Notes:
 
 [COST.md](COST.md) has the full ledger with sources.
 
-- The LCSC parts for one watch cost $3.01. The order at minimum quantities costs $10.89, including the $3 handling fee for orders below $15.
+- The LCSC parts for one watch cost €2.78. The order at minimum quantities costs €10.06, including the €2.77 handling fee for orders below US$15.
 - LCSC charges EU import duty on EU parcels: EUR 3 per product category, and EUR 2 per customs line from 2026-11-01. For this BOM the duty is higher than the parts. An EU seller (TME, Farnell) for the whole BOM avoids it.
 - The CNC case prices are in [COST.md](COST.md).
 
