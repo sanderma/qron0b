@@ -1,6 +1,7 @@
 #include <avr/io.h>
 
 // RTC functions
+void rtc_pins_init();
 void rtc_init();
 
 void rtc_write_byte(uint8_t data);
@@ -11,6 +12,7 @@ uint8_t rtc_read_register(uint8_t reg);
 
 void rtc_set_time(uint8_t hours, uint8_t minutes, uint8_t seconds);
 void rtc_get_time(uint8_t *hours, uint8_t *minutes, uint8_t *seconds);
+uint8_t rtc_time_valid();
 
 // Helpers
 uint8_t bcd_to_binary(uint8_t bcd);

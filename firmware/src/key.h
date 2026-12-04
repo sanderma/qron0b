@@ -9,4 +9,4 @@ typedef enum {
     KEY_LONG_PRESS
 } KeyEvent;
 
-KeyEvent read_key(volatile uint16_t time);
+KeyEvent read_key(uint16_t time);

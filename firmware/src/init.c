@@ -66,6 +66,8 @@ void enter_deep_sleep() {
     PIN_LOW(PORTA, RTC_IO);
 
     // Set sleep mode settings
+    // The caller must have disabled the WDT: power-down current is 0.13 uA
+    // typ. with WDT off vs. 4 uA typ. with WDT on (ATtiny24A/44A Table 20-1).
     set_sleep_mode(SLEEP_MODE_PWR_DOWN);
     sleep_enable();
     GIFR |= (1 << PCIF0); // Clear any pending pin-change interrupt
@@ -75,8 +77,16 @@ void enter_deep_sleep() {
 
     // After sleep
     sleep_disable();
-    rtc_init(); // Restore RTC pins
+    rtc_pins_init(); // Restore RTC pins (RTC registers keep their config)
     shift_register_init(); // Restore shift register
+}
+
+// Idle until the next interrupt (normally the 1 ms TIM1 tick)
+// Timer1 keeps running in idle mode, so this paces the main loop to the tick
+// instead of busy-waiting.
+void idle_until_tick() {
+    set_sleep_mode(SLEEP_MODE_IDLE);
+    sleep_mode();
 }
 
 // Util to parse __TIME__ macro (__TIME__ is "HH:MM:SS")

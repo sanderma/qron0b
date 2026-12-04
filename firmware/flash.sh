@@ -1,20 +1,18 @@
 #!/usr/bin/env bash
+# Flash the firmware (wrapper around the Makefile).
+#   ./flash.sh            # flash firmware only
+#   ./flash.sh --fuses    # flash low fuse (0x62) + firmware (first flash)
+# Extra arguments are passed to make, e.g.:
+#   ./flash.sh PORT=USB1
+#   ./flash.sh MCU=attiny24a AVRDUDE_PART=t24
 
 set -e # Stop script early if a command fails
+cd "$(dirname "$0")"
 
-HEX_FILE="build/main.hex"
-PORT="USB0"
-
-# Check if build exists
-if [ ! -f "$HEX_FILE" ]; then
-    echo "Error: $HEX_FILE not found. Please run ./build.sh first."
-    exit 1
-fi
-
-# Flash the board
-echo "Running avrdude..."
+TARGET=flash
 if [ "$1" = "--fuses" ]; then
-    avrdude -c arduino -p t24 -P /dev/tty$PORT -b 19200 -B 50 -e -U lfuse:w:0x62:m -U flash:w:build/main.hex:i -F
-else
-    avrdude -c arduino -p t24 -P /dev/tty$PORT -b 19200 -B 50 -e -U flash:w:build/main.hex:i -F
+    TARGET=flash_fuses
+    shift
 fi
+
+make "$TARGET" "$@"

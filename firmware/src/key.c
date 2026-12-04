@@ -2,7 +2,7 @@
 #include "gpio.h"
 
 // Read event from key
-KeyEvent read_key(volatile uint16_t time) {
+KeyEvent read_key(uint16_t time) {
     static uint16_t start_time = 0; // Start time of the event
     static uint8_t handled = 0; // Has the event been handled already?
     

@@ -1,6 +1,6 @@
 -xc
 --target=avr
--mmcu=attiny24a
+-mmcu=attiny44a
 -Os
 -I/usr/avr/include
 -I.

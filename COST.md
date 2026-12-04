@@ -82,8 +82,8 @@ If this session runs on a Claude subscription, these are equivalent API prices, 
 | 5 | Verify prices | Sonnet | 175,570 | $0.35–1.76 |
 | 6 | Verify repo facts | Sonnet | 170,590 | $0.34–1.71 |
 | 7 | Case quotes | Sonnet | running | |
-| 8 | Firmware fixes | Opus | running | |
+| 8 | Firmware fixes | Opus | 143,061 | $0.57–2.86 |
 | 9 | CNC case design | Opus | running | |
-| | **Agents so far** | | **806,768** | **$1.82–9.12** |
+| | **Agents so far** | | **949,829** | **$2.39–11.98** |
 
 The main conversation's own token use is not reported to me, so it is not in this table.
