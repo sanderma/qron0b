@@ -47,6 +47,21 @@ Note on LEDs: red chosen (2026-12-04). The original uses blue, but blue Vf is to
 | EU €3 duty per product category (LCSC rule), ~6–7 categories | €18–21 |
 | EU €2 handling per customs line (from 2026-11-01) | per line, collected by LCSC on most carriers |
 
+### Reference: original printed case, live JLC3DP quotes (anonymous upload, 2026-12-04)
+
+Per set of Bottom + TopGlass (USD, qty 1, standard build, no finishing):
+
+| Material | Price per set |
+|---|---|
+| SLA 9600 resin | $0.64 |
+| SLA Black resin | $2.28 |
+| MJF PA12 nylon | $2.26 |
+| SLM 316L stainless | $10.91 |
+| SLM titanium TC4 | $12.19 |
+
+JLC3DP shipping to NL (live): Global Standard Direct Line $6.36 (0.13 kg, 10–12 days), EuroPacket $11.99, DHL $23.21.
+Glass reference (Esslinger, live): round mineral 32 mm x 1 mm $1.65.
+
 ### Case (CNC aluminium)
 
 | Item | Price |
@@ -81,9 +96,11 @@ If this session runs on a Claude subscription, these are equivalent API prices, 
 | 4 | Verify datasheets | Sonnet | 177,166 | $0.35–1.77 |
 | 5 | Verify prices | Sonnet | 175,570 | $0.35–1.76 |
 | 6 | Verify repo facts | Sonnet | 170,590 | $0.34–1.71 |
-| 7 | Case quotes | Sonnet | running | |
+| 7 | Case quotes (old printed case) | Sonnet | 135,725 | $0.27–1.36 |
 | 8 | Firmware fixes | Opus | 143,061 | $0.57–2.86 |
 | 9 | CNC case design | Opus | 232,216 | $0.93–4.64 |
-| | **Agents so far** | | **1,182,045** | **$3.32–16.62** |
+| 10 | CNC case quotes (new STEP) | Sonnet | running | |
+| 11 | Update BUILD.md | Sonnet | running | |
+| | **Agents so far** | | **1,317,770** | **$3.59–17.98** |
 
 The main conversation's own token use is not reported to me, so it is not in this table.
