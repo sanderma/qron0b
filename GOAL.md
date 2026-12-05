@@ -9,7 +9,7 @@ The aim is to build a watch, not to finish one specific project. The qron0b work
 
 ## Hard constraints
 - 1 or 2 units, personal use, not for sale.
-- Hobby-level hand soldering; JLCPCB assembly is allowed for fine-pitch parts.
+- No soldering by the user. The board comes fully assembled from the fab (JLCPCB or PCBWay). The user only swaps it into the donor watch and flashes the firmware without soldering (pogo-pin adapter or fab programming).
 - Parts ordered from the Netherlands; show prices in euro, with source.
 - Only checked facts in docs; if something cannot be checked, say why.
 - Battery life: at least several months with normal use (target to be set per display type).
