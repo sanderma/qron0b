@@ -16,9 +16,7 @@ The aim is to build a watch, not to finish one specific project. The qron0b work
 
 ## Decisions
 - Display: binary LEDs, like qron0b (chosen 2026-12-05).
-
-## Open decisions
-- Donor watch model.
+- Donor: Casio A158WA, stainless steel (module 593, CR2016; chosen 2026-12-05). The board must also fit the F-91W (same module) for test fitting.
 
 ## Earlier work
 The qron0b improvements stay in this repository (BUILD.md, COST.md, firmware fixes, cad/cnc/). They are a fallback, and the firmware is a base for the new board.
